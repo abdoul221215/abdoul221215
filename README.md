@@ -29,8 +29,7 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 
 ## 🌱 Currently Learning 
 
-- [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
-- [Another skill, e.g., Cloud data warehousing with Google BigQuery.]
+- Common table expressions (CTEs): writing cleaner, multi-step queries
 
 ## 🛠️ Technical Skillset
 
