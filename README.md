@@ -26,7 +26,7 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 
 - **Project A:  Building a Power BI dashboard for my car sales analysis (MySQL → Power BI), focused on seller performance and state-level demand
 - **Project B:  Sharpening my SQL with window functions and multi-table joins
--
+
 ## 🌱 Currently Learning 
 
 - [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
