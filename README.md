@@ -24,10 +24,9 @@ My focus is on building dashboards that get used, automating repetitive tasks to
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
-- **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
-- **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.]
-
+- **Project A:  Building a Power BI dashboard for my car sales analysis (MySQL → Power BI), focused on seller performance and state-level demand
+- **Project B:  Sharpening my SQL with window functions and multi-table joins
+-
 ## 🌱 Currently Learning 
 
 - [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
